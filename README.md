@@ -1,5 +1,7 @@
 # Connsulting Claude Code and Codex Plugins
 
+Retired 2026-12-20. Do not add this marketplace. Live skills now live in their own repos: `connsulting/big-plan` for Big Plan. Async work and bonus-drain are retired in favor of T3 scheduled tasks.
+
 A marketplace of Claude Code and Codex plugins from Connsulting.
 
 ## Installation
